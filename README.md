@@ -21,13 +21,15 @@ LiveAutomationSeleniumProject/
 ├── README.md
 └── src/
     ├── main/java/
-    │   ├── base/          # BasePage (reusable UI actions) & BaseTest (setup/teardown lifecycle)
+    │   ├── base/          # BasePage (reusable UI actions)
     │   ├── config/        # ConfigReader (reads config.properties & CLI system overrides)
     │   ├── driver/        # DriverFactory (ThreadLocal browser initialization & cleanup)
     │   ├── pages/         # Page Object classes (HomePage)
     │   └── utils/         # WaitUtils (explicit WebDriverWait wrappers)
     └── test/
-        ├── java/tests/    # TestNG test classes (HomePageSmokeTest)
+        ├── java/
+        │   ├── base/      # BaseTest (setup/teardown lifecycle)
+        │   └── tests/     # TestNG test classes (HomePageSmokeTest)
         └── resources/     # config.properties
 ```
 
@@ -39,7 +41,7 @@ LiveAutomationSeleniumProject/
    ```
 2. **Run the smoke test on default browser (Chrome):**
    ```bash
-   mvn clean test
+   mvn -U clean test
    ```
 3. **Run with a custom browser or headless mode via CLI:**
    ```bash
