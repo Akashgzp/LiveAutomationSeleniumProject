@@ -36,7 +36,7 @@ LiveAutomationSeleniumProject/
 ## Setup & Running the Smoke Test
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Akashgzp/LiveAutomationSeleniumProject.git
    cd LiveAutomationSeleniumProject
    ```
 2. **Run the smoke test on default browser (Chrome):**
